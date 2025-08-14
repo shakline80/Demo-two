@@ -1,0 +1,507 @@
+/* XL Device :1200px. */
+@media (min-width: 1200px) and (max-width: 1449px) {
+  .team_item h4 {
+      font-size: 28px;
+  }
+  .area_title h2 {
+      font-size: 42px;
+  }
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+@media (min-width: 1200px) and (max-width: 1300px) {
+
+
+
+}
+
+
+
+
+
+
+
+/* LG Device :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+  .footer-widget ul li a {
+      font-size: 16px;
+      line-height: 25px;;
+  }
+  .hero-text h1 {
+      font-size: 60px;
+      line-height: 70px;
+  }
+  .hero-area {
+    padding-top: 200px;
+    padding-bottom: 100px;
+  }
+  .download-info p {
+    font-size: 18px;
+  }
+  .store_option img {
+    max-height: 50px;
+  }
+  .about-hero h2 {
+      font-size: 40px;
+  }
+  .about-hero p {
+      font-size: 18px;
+  }
+  .team_item h4 {
+      font-size: 25px;
+      line-height: 40px;
+  }
+  .team_item p {
+      font-size: 14px;
+  }
+  .area_title h2 {
+      font-size: 36px;
+      line-height: 45px;
+  }
+
+
+
+
+
+
+
+
+
+}
+ 
+
+
+/* LG Device :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+  .mainmenu ul li a {
+    font-size: 16px;
+  }
+  .btn_basic {
+    padding: 10px 20px;
+  }
+  .mainmenu ul li {
+    margin-right: 30px;
+  }
+  .logo img {
+    width: 125px;
+  }
+  .hero-text h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+  .hero-area {
+    padding-top: 180px;
+    padding-bottom: 100px;
+  }
+  .topup-area {
+    padding: 90px 0;
+  }
+  .topup-icon {
+    width: 100px;
+    height: 100px;
+  }
+  .topup-icon img {
+    max-height: 60px;
+  }
+  .topup-text h2 {
+    font-size: 28px;
+    line-height: 35px;
+  }
+  .topup-text p {
+    font-size: 17px;
+    line-height: 25px;
+  }
+  .btn_bold {
+    width: 160px;
+    height: 50px;
+    line-height: 46px;
+    text-align: center;
+    padding: 0 !important;
+    font-size: 18px;
+  }
+  .download-info h3 {
+    font-size: 40px;
+    line-height: 52px;
+  }
+  .download-info p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .download-info p br{
+    display: none;
+  }
+  .store_option img {
+    max-height: 45px;
+  }
+  .footer-widget ul li a {
+    font-size: 15px;
+    line-height: 25px;
+  }
+  .footer-widget ul li span {
+    width: 20px;
+    margin-right: 7px;
+  }
+  .footer-logo img {
+    width: 135px;
+  }
+  .footer-logo {
+    margin-bottom: 40px;
+  }
+  .footer-bottom {
+    width: 100%;
+  }
+  footer {
+    padding-top: 60px;
+    padding-bottom: 25px;
+  }
+  .social-link ul li a img {
+    width: 25px;
+  }
+  .mackup img {
+    width: 250px;
+  }
+  .about-hero h2 {
+      font-size: 36px;
+      line-height: 46px;
+  }
+  .about-hero p {
+      font-size: 16px;
+  }
+  .about-hero-area {
+      background: #FFFFFF;
+      padding-top: 90px;
+      padding-bottom: 50px;
+  }
+  .area_title h2 {
+      font-size: 36px;
+      line-height: 40px;
+  }
+  .team_item h4 {
+      font-size: 25px;
+      line-height: 40px;
+  }
+  .form_field button {
+    height: 54px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.service_modal_title h2 {
+  font-size: 28px;
+  line-height: 34px;
+}
+.service_modal_title p {
+  font-size: 15px;
+  line-height: 24px;
+}
+.modal-content {
+  padding:20px 15px;
+}
+.form_field input {
+  height: 50px;
+}
+.form_field button {
+  margin-top: 15px;
+}
+.thanks_text img {
+  width: 270px;
+}
+.thanks_text h2 {
+  font-size: 32px;
+  line-height: 42px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+/* SM Small Device :320px. */
+@media only screen and (max-width: 767px) {
+
+  .logo img {
+    width: 130px;
+  }
+  header.header-area {
+    padding: 25px 0;
+  }
+  .menu_trigger{
+      display: block;
+      width: 28px;
+      cursor: pointer;
+  }
+  .header-right-wrap {
+    display: block;
+    width: 280px;
+    position: fixed;
+    height: 100%;
+    background: #eee;
+    top: 0;
+    right: -100%;
+    transition: .3s all;
+    z-index: 99;
+    -webkit-box-shadow: 0px 0px 10px -5px rgba(56,56,56,1);
+    -moz-box-shadow: 0px 0px 10px -5px rgba(56,56,56,1);
+    box-shadow: 0px 0px 10px -5px rgba(56,56,56,1);
+    padding: 20px;
+    padding-top: 80px;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .mainmenu ul li {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .header-btn a {
+    background: #21214a;
+    color: #fff;
+  }
+  .menu_x {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    cursor: pointer;
+    display: inline-block;
+  }
+  .menu_x img {
+    width: 15px;
+  }
+  .menu_trigger img{
+    display: block;
+    width: 24px;
+    cursor: pointer;
+  }
+  .header-right-wrap.active {
+    right: 0;
+    opacity: 1;
+    visibility: visible;
+  }
+  .hero-area {
+      padding: 60px 0;
+      padding-top: 120px;
+  }
+  .hero-text h1 {
+    font-size: 40px;
+    line-height: 50px;
+  }
+  .hero-text {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+  .hero-thumb {
+    text-align: center;
+  }
+  .hero-thumb img{
+    max-width: 320px;
+  }
+  .topup-area {
+    padding: 60px 0;
+    padding-top: 0;
+  }
+
+  .topup-icon {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+  }
+  .topup-icon img {
+    max-height: 56px;
+  }
+  .topup-text p {
+    font-size: 18px;
+  }
+  .topup-text h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+  .btn_bold {
+    border-radius: 100px;
+    width: 150px;
+    height: 50px;
+    line-height: 49px;
+    font-size: 18px;
+  }
+  .topup-info {
+    margin-top: 60px;
+  }
+  .mackup img {
+    width: 220px;
+    margin-bottom: 50px;
+  }
+  .download-info {
+    padding-left: 0;
+    text-align: center;
+  }
+  .download-info h3 {
+    font-size: 32px;
+    line-height: 45px;
+  }
+  .download-info p {
+    font-size: 16px;
+    line-height: 25px;
+  }
+  .download-info p br {
+  display: none;
+  }
+  .store_option img {
+    max-height: 40px;
+    width: auto;
+    margin-right: 0;
+    margin: 0 5px;
+  }
+  .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    float: none;
+    align-items: center;
+    text-align: center;
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+  .social-link ul li a img {
+    width: 26px;
+  }
+  .social-link {
+    margin-bottom: 25px;
+  }
+  footer {
+    padding-top: 50px;
+    padding-bottom: 25px;
+  }
+  .footer-logo img {
+    width: 130px;
+  }
+  .footer-widget {
+    margin-top: 50px;
+  }
+  .subscription input {
+    width: 72%;
+  }
+  .subscription button {
+    width: 90px;
+  }
+  .footer-widget ul li a {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .footer-widget ul li span {
+    width: 22px;
+  }
+  .team_item h4 {
+      font-size: 16px;
+      line-height: 34px;
+      font-weight: 600;
+  }
+  .team_item p {
+      font-size: 14px;
+  }
+  .about-hero p {
+      font-size: 16px;
+      line-height: 24px;
+  }
+  .about-hero h2 {
+      font-size: 32px;
+      line-height: 42px;
+  }
+  .about-hero-area {
+    background: #FFFFFF;
+    padding-top: 120px;
+    padding-bottom: 50px;
+  }
+  .area_title h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+  .form_field textarea {
+      height: 120px;
+  }
+  .form_field button {
+      margin-top: 30px;
+      height: 50px;
+      font-size: 16px;
+      line-height: 24px;
+  }
+  .about-hero {
+      max-width: 450px;
+      text-align: center;
+  }
+  .about-hero-area {
+      padding-top: 150px;
+      padding-bottom: 0;
+  }
+  .service_modal_title h2 {
+      font-size: 28px;
+      line-height: 34px;
+  }
+  .service_modal_title p {
+      font-size: 15px;
+      line-height: 24px;
+  }
+  .modal-content {
+      padding:20px 15px;
+  }
+  .form_field input {
+      height: 50px;
+  }
+  .form_field button {
+      margin-top: 15px;
+  }
+  .thanks_text img {
+      width: 270px;
+  }
+  .thanks_text h2 {
+      font-size: 30px;
+      line-height: 35px;
+  }
+  .team_item img {
+    margin-bottom: 10px;
+}
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* SM Small Device :550px. */
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+
+  
+    
+    
+ 
+}
